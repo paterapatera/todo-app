@@ -1,10 +1,6 @@
 import { InertiaLinkProps } from '@inertiajs/react';
 import { LucideIcon } from 'lucide-react';
 
-export interface Auth {
-    user: User;
-}
-
 export interface BreadcrumbItem {
     title: string;
     href: string;
@@ -25,7 +21,6 @@ export interface NavItem {
 export interface SharedData {
     name: string;
     quote: { message: string; author: string };
-    auth: Auth;
     sidebarOpen: boolean;
     [key: string]: unknown;
 }
