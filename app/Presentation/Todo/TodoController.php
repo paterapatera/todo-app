@@ -3,7 +3,6 @@
 namespace App\Presentation\Todo;
 
 use App\Application\Todo\Services\CreateTodoService;
-use App\Presentation\Todo\StoreTodoRequest;
 use Illuminate\Http\RedirectResponse;
 use Inertia\Inertia;
 use Inertia\Response;

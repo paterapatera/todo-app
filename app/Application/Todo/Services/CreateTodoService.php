@@ -27,22 +27,13 @@ class CreateTodoService
      */
     public function create(array $data): Todo
     {
-        // nanoidを明示的に生成してTodoIdバリューオブジェクトを作成
-        $id = TodoId::fromString($this->nanoidClient->generateId());
-
-        // バリューオブジェクトを作成
-        $title = TodoTitle::fromString($data['title']);
-        $completed = TodoCompleted::fromBool(false);
-        $createdAt = CreatedAt::now();
-        $updatedAt = UpdatedAt::now();
-
-        // 純粋なドメインエンティティを作成
+        // ドメインエンティティを生成
         $todo = new Todo(
-            id: $id,
-            title: $title,
-            completed: $completed,
-            createdAt: $createdAt,
-            updatedAt: $updatedAt
+            id: TodoId::fromString($this->nanoidClient->generateId()),
+            title: TodoTitle::fromString($data['title']),
+            completed: TodoCompleted::fromBool(false),
+            createdAt: CreatedAt::now(),
+            updatedAt: UpdatedAt::now()
         );
 
         // リポジトリを通じて永続化
