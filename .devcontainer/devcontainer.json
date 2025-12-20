@@ -6,6 +6,9 @@
 	],
 	"service": "laravel.test",
 	"workspaceFolder": "/var/www/html",
+	"mounts": [
+		"source=${localEnv:HOME}/.ssh,target=/home/sail/.ssh,type=bind,readonly"
+	],
 	"customizations": {
 		"vscode": {
 			"extensions": [
