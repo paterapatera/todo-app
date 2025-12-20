@@ -1,5 +1,6 @@
 <?php
 
+use App\Presentation\Todo\TodoController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use Laravel\Fortify\Features;
@@ -15,5 +16,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
         return Inertia::render('dashboard');
     })->name('dashboard');
 });
+
+Route::get('todos/create', [TodoController::class, 'create'])->name('todos.create');
+Route::post('todos', [TodoController::class, 'store'])->name('todos.store');
 
 require __DIR__.'/settings.php';
