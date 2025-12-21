@@ -1,0 +1,43 @@
+{
+  "name": "todo-add",
+  "description": "Todoアイテムを追加する機能の実装",
+  "language": "ja",
+  "status": "tasks-generated",
+  "created_at": "2025-01-27",
+  "phases": {
+    "requirements": {
+      "status": "completed",
+      "completed_at": "2025-01-27"
+    },
+    "gap_analysis": {
+      "status": "completed",
+      "completed_at": "2025-01-27"
+    },
+    "design": {
+      "status": "completed",
+      "completed_at": "2025-01-27"
+    },
+    "tasks": {
+      "status": "completed",
+      "completed_at": "2025-01-27"
+    },
+    "implementation": {
+      "status": "pending",
+      "completed_at": null
+    }
+  },
+  "approvals": {
+    "requirements": {
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": false
+    }
+  },
+  "updated_at": "2025-01-27T00:00:00Z"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "remove-unnecessary-screens",
+  "description": "TODO以外の画面を削除してUIを簡素化する機能",
+  "language": "ja",
+  "status": "implementation-completed",
+  "created_at": "2025-12-20T23:13:32Z",
+  "phases": {
+    "requirements": {
+      "status": "completed",
+      "completed_at": "2025-12-20T23:14:13Z"
+    },
+    "gap_analysis": {
+      "status": "completed",
+      "completed_at": "2025-12-20T23:18:45Z"
+    },
+    "design": {
+      "status": "completed",
+      "completed_at": "2025-12-20T23:22:25Z"
+    },
+    "tasks": {
+      "status": "completed",
+      "completed_at": "2025-12-20T23:25:31Z"
+    },
+    "implementation": {
+      "status": "completed",
+      "completed_at": "2025-12-20T23:35:00Z"
+    }
+  },
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": true
+    }
+  },
+  "updated_at": "2025-12-20T23:35:00Z"
+}
+

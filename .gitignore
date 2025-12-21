@@ -26,7 +26,6 @@ yarn-error.log
 /.nova
 /.vscode
 /.cursor
-/.kiro
 /.zed
 
 # Playwright
